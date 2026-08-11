@@ -1,0 +1,109 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: #212121;
+    background: linear-gradient(180deg, rgba(33, 33, 33, 1) 0%, rgba(0, 0, 0, 1) 96%);
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.navbar {
+    padding: 10px 0 0 20px;
+}
+
+.navbar ul {
+
+    list-style: none;
+    text-align: center;
+    border: 1px solid #ffffff79;
+    box-sizing: border-box;
+    border-radius: 30px;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    padding: 10px 20px;
+    word-spacing: 20px;
+    overflow: visible;
+    white-space: nowrap;
+    box-shadow: 0px 0px 10px #ffffff79;
+    z-index: 5;
+    top: 0;
+    float:left;
+    
+
+
+}
+.navbar li {
+    display: inline-block;
+    margin: 5px 0 5px;
+
+}
+.navbar li a {
+    text-decoration: none;
+    color: #fff;
+    font-family: josefin sans, sans-serif;
+    font-size: 15px;
+    display: inline-block;
+    transition: transform 0.25s ease, color 0.25s ease;
+    transform-origin: center;
+}
+
+.navbar li:hover a {
+    transform: scale(1.2);
+    border-bottom: 1px solid #ffffff79;
+}
+
+.texto h1 {
+    color: #fff;
+    font-family: josefin sans, sans-serif;
+    text-align: center;
+    margin-top: 100px;
+    margin-bottom: 10px;
+    padding: 0 0 10px;
+    border-bottom: 1px solid #ffffff79;
+    margin: 0 200px 0 200px;
+}
+
+.texto p {
+    color: #fff;
+    font-family: josefin sans, sans-serif;
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+
+
+table {
+  border-collapse: separate; /* Obrigatório para o border-radius funcionar */
+  border-spacing: 0;         /* Remove espaços duplos entre as bordas */
+  border: 2px solid #ffffff;    /* Cor da borda externa */
+  border-radius: 10px;        /* Define o arredondamento das bordas */
+  overflow: hidden;          /* Garante que o fundo das células não passe do fundo arredondado */
+  margin:auto;
+}
+
+th, td {
+  border-bottom: 2px solid #eee; /* Linhas divisórias internas horizontais */
+  border-right: 2px solid #eee;  /* Linhas divisórias internas verticais */
+  padding: 10px;                 /* Espaçamento interno para o texto não sufocar */
+  color: #ffffff;
+  text-align:center;
+}
+
+.perfil td img {
+    width:200px;
+    height:200px;
+    border-radius:50%;
+}
+
+
+.links td img {
+    width:100px;
+}
+.links td img:hover {
+    transform: scale(1.2);
+}
